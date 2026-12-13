@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<persistence version="3.1" xmlns="https://jakarta.ee/xml/ns/persistence">
+  <persistence-unit name="ApplianceRepair" transaction-type="RESOURCE_LOCAL">
+    <provider>org.hibernate.jpa.HibernatePersistenceProvider</provider>
+    <class>main.appliancerepair.Customer</class>
+    <class>main.appliancerepair.CustomerPhone</class>
+    <class>main.appliancerepair.Appliance</class>
+    <class>main.appliancerepair.Technician</class>
+    <class>main.appliancerepair.TechnicianSkill</class>
+    <class>main.appliancerepair.SparePart</class>
+    <class>main.appliancerepair.ServiceRequest</class>
+    <class>main.appliancerepair.RequestPart</class>
+    <class>main.appliancerepair.Payment</class>
+    <exclude-unlisted-classes>false</exclude-unlisted-classes>
+    <properties>
+      <property name="jakarta.persistence.jdbc.url" value="jdbc:postgresql://localhost:5432/appliance_repair"/>
+      <property name="jakarta.persistence.jdbc.user" value="postgres"/>
+      <property name="jakarta.persistence.jdbc.password" value="1942007"/>
+      <property name="jakarta.persistence.jdbc.driver" value="org.postgresql.Driver"/>
+      <!-- update = create the tables if missing and keep the data (as in Lab 8) -->
+      <property name="hibernate.hbm2ddl.auto" value="update"/>
+      <property name="hibernate.show_sql" value="false"/>
+    </properties>
+  </persistence-unit>
+</persistence>
